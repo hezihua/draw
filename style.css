@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 1200px;
+    width: 100%;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#video {
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    transform: scaleX(-1);
+    margin: 0 auto;
+    display: block;
+}
+
+.canvas-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#drawingCanvas {
+    width: 100%;
+    max-width: 640px;
+    height: 480px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin: 0 auto;
+    display: block;
+}
+
+.controls {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.color-picker,
+.size-picker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+input[type="color"] {
+    width: 50px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+}
+
+input[type="range"] {
+    width: 100px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #ff6666;
+} 

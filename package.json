@@ -1,0 +1,18 @@
+{
+  "name": "hand-drawing-app",
+  "version": "1.0.0",
+  "description": "A web-based drawing application using hand tracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@mediapipe/hands": "^0.4.0",
+    "@mediapipe/camera_utils": "^0.3.0",
+    "@mediapipe/drawing_utils": "^0.3.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
